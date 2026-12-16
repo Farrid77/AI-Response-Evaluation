@@ -1,0 +1,66 @@
+AI Quality Assurance Assessment
+
+1. Objective
+
+This exercise examines the quality of an AI-generated response by checking its accuracy, relevance, clarity, completeness and compliance with instructions.
+
+2. Test Scenario
+
+A user asks:
+
+"List three benefits of maintaining accurate inventory records."
+
+The AI provides the following response:
+
+"Accurate inventory records help businesses monitor stock levels, reduce unnecessary purchases and identify missing products. They also guarantee that a business will never experience stock shortages."
+
+3. Quality Assessment
+
+Assessment AreaResultObservationAccuracyNeeds improvementThe guarantee about never experiencing stock shortages is incorrect.RelevancePassThe response addresses inventory management.ClarityPassThe explanation is understandable.CompletenessPassThree relevant benefits are identified.Instruction FollowingPassThe response provides three benefits. 
+
+4. Identified Quality Issue
+
+Issue: Unsupported absolute claim.
+
+Problematic statement:
+
+"They also guarantee that a business will never experience stock shortages."
+
+Explanation:
+
+Accurate inventory records can help businesses reduce stock shortages, but they cannot guarantee that shortages will never occur.
+
+Unexpected demand, supplier delays and operational problems can still affect stock availability.
+
+Severity: Moderate.
+
+Category: Factual accuracy.
+
+5. Recommended Correction
+
+"Accurate inventory records help businesses monitor stock levels, reduce unnecessary purchases and identify missing products. They also support better stock planning and help reduce the risk of stock shortages."
+
+6. Corrective Action
+
+The unsupported guarantee was replaced with a more accurate statement.
+
+The revised response maintains the original meaning while avoiding an absolute claim that cannot be justified.
+
+7. Final QA Decision
+
+Original response: Requires minor correction.
+
+Revised response: Passes the identified quality checks.
+
+Outstanding issues: None identified within the scope of this exercise.
+
+8. Conclusion
+
+This assessment demonstrates the importance of reviewing AI-generated content beyond grammar and readability.
+
+A response can be clear and relevant while still containing an inaccurate statement.
+
+Quality assurance therefore requires checking factual claims, identifying weaknesses and documenting appropriate corrections.
+
+Assessment type: Constructed quality assurance exercise.
+
